@@ -111,7 +111,7 @@ p {
     flex: 1;
 }
 
-ul.skills, ul.hobbies, ul.insights, ul.publications, ul.news {
+ul.skills, ul.hobbies, ul.insights, ul.publications, ul.news, ul.project-list {
     list-style: none;
     padding: 0;
     margin: 1rem 0;
@@ -153,6 +153,40 @@ li {
     animation: pulse 1s infinite;
 }
 
+.icon.project {
+    color: gold;
+    margin-right: 0.5rem;
+    animation: pulse 1s infinite;
+}
+
+.project-list li {
+    margin-bottom: 1rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.project-list li:hover {
+    background-color: #eef2f7;
+    transform: translateX(6px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
+.project-list li {
+    margin-bottom: 1rem;
+    padding: 0.5rem 0.75rem;
+    border-radius: 6px;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.project-list li:hover {
+    background-color: #eef2f7;
+    transform: translateX(6px);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
+}
+
 h3 {
     color: #2c3e50;
     margin-top: 2rem;
@@ -191,10 +225,21 @@ h3 {
     font-weight: bold;
 }
 
+#technology .page-container {
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+}
+
 .page-container {
     display: flex;
     flex-direction: column;
     gap: 2rem;
+}
+
+#technology h3 {
+    margin-top: 1.25rem;
+    margin-bottom: 0.5rem;
 }
 
 /* Responsive */
